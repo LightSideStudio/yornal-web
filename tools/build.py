@@ -117,7 +117,7 @@ def faq(q, *a):
 # Los nombres de los negocios, en el orden de KINDS.
 HOME = {
     "es": {
-        "h1": "Tu caja del día,<br>sin líos",
+        "h1": "Tu negocio al día,<br>sin líos",
         "lead": "Toca un servicio cada vez que lo hagas. Yornal lleva la suma y te dice cómo vas.",
         "trial": "2 semanas gratis. Después, 9,99 € al mes.",
         "pick": "¿Qué negocio tienes?",
@@ -340,7 +340,7 @@ PRIVACY["en"] = f"""<article class="wrap doc">
 <p>If this policy changes, it will be updated here with its date.</p>
 </article>"""
 
-page("es", "home", "Yornal: tu caja del día, sin líos",
+page("es", "home", "Yornal: tu negocio al día, sin líos",
      f"Apunta con un toque lo que haces en tu negocio y mira cómo vas. Para peluquerías, estética, fisioterapia, clases, cafeterías y más. 2 semanas gratis; después, {PRICE['es']} al mes.",
      home("es"), script=True)
 page("es", "privacy", "Política de privacidad · Yornal",

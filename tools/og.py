@@ -4,7 +4,7 @@ Uso: python3 tools/og.py es|en captura.png foto-del-local.jpg"""
 import sys
 from PIL import Image, ImageDraw, ImageFont
 idioma, captura, local = sys.argv[1:4]
-TITULO = {"es": "Tu caja del día,\nsin líos", "en": "Your day’s sales,\nno fuss"}[idioma]
+TITULO = {"es": "Tu negocio al día,\nsin líos", "en": "Your day’s sales,\nno fuss"}[idioma]
 W, H = 1200, 630
 bg = Image.new("RGB", (W, H), "#151515")
 f = Image.open(local).convert("RGB").resize((760, 760)).crop((0, 65, 760, 695))
