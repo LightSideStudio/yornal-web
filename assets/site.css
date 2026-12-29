@@ -105,6 +105,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 footer nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
 
 @media (max-width: 800px) {
+  .nav nav { gap: 0; margin-right: -8px; }
+  .nav nav a { padding-inline: 8px; font-size: 15px; }
   .portada .wrap { grid-template-columns: 1fr; gap: 8px; }
   .texto { padding-block: 40px 0; }
   .local { width: 100%; top: 38%; height: 62%; -webkit-mask-image: linear-gradient(transparent, #000 40%); mask-image: linear-gradient(transparent, #000 40%); }
@@ -114,4 +116,5 @@ footer nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
   .fila.inversa > div:first-child { order: 0; }
   .fila .movil { max-width: min(74vw, 300px); }
 }
+@media (max-width: 359px) { .nav nav a:first-child { display: none; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } html { scroll-behavior: auto; } }
