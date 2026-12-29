@@ -135,7 +135,7 @@ HOME = f"""<div class="escena" id="escena" style="--c:#{KINDS[0][2]}">
     <h2>2 semanas gratis.<br>Después, {PRICE} al&nbsp;mes.</h2>
     <div class="letra">
       <p>Un solo precio con todo dentro. Se renueva cada mes y lo cancelas cuando quieras desde tu iPhone.</p>
-      <p><strong>Si lo dejas, no pierdes nada.</strong> Podrás ver, corregir y exportar todo lo que tengas. Lo único que se para es apuntar cosas nuevas.</p>
+      <p><strong>Si lo dejas, no pierdes nada.</strong> Podrás ver y exportar todo lo que tengas. Lo único que se para es apuntar.</p>
       {store_button()}
     </div>
   </div>
@@ -164,7 +164,7 @@ SUPPORT = f"""<article class="wrap doc">
 <h2>Suscripción</h2>
 {faq("¿Cuánto cuesta?", f"Las 2 primeras semanas son gratis. Después, {PRICE} al mes en España. En otros países, el precio que veas en la app antes de suscribirte.")}
 {faq("¿Cómo la cancelo?", "En el iPhone: Ajustes → tu nombre → Suscripciones → Yornal. Para que no se cobre el siguiente periodo, hazlo al menos 24 horas antes de que empiece. También vale para la prueba gratis.")}
-{faq("¿Pierdo mis datos si la cancelo?", "No. Podrás verlos, corregirlos y exportarlos cuando quieras. Solo deja de poderse apuntar.")}
+{faq("¿Pierdo mis datos si la cancelo?", "No. Podrás verlos y exportarlos cuando quieras. Solo deja de poderse apuntar.")}
 {faq("He cambiado de iPhone y me pide suscribirme", "Toca «Restaurar compra» en la pantalla de la suscripción, con la misma cuenta de Apple con la que pagaste.")}
 {faq("¿Cómo pido un reembolso?", 'Los pagos y las devoluciones los lleva Apple. Se piden en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.')}
 </article>"""
