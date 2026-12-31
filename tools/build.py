@@ -18,7 +18,7 @@ EMAIL = "yornal@lightsidestudio.com"
 APPSTORE_URL = ""
 TERMS = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 UPDATED = {"es": "29 de diciembre de 2026", "en": "December 29, 2026"}
-PRICE = {"es": "9,99 €", "en": "$11.99"}
+PRICE = {"es": "9,99 € al mes o 99,99 € al año", "en": "$11.99 a month or $119.99 a year"}
 
 # El mismo orden y colores que en la app.
 KINDS = [("peluqueria", "C0392B"), ("estetica", "C2256B"), ("fisio", "0F766E"), ("psicologia", "4B45C6"), ("entrenador", "8E3FA8"),
@@ -119,7 +119,7 @@ HOME = {
     "es": {
         "h1": "Tu negocio al día,<br>sin líos",
         "lead": "Toca un servicio cada vez que lo hagas. Yornal lleva la suma y te dice cómo vas.",
-        "trial": "2 semanas gratis. Después, 9,99 € al mes.",
+        "trial": f"2 semanas gratis. Después, {PRICE['es']}.",
         "pick": "¿Qué negocio tienes?",
         "pick_text": "Elígelo y empiezas con sus servicios y unos precios de partida. Los cambias a tu gusto.",
         "other_kind": "¿No está el tuyo? Empiezas desde cero y pones lo que quieras.",
@@ -132,7 +132,7 @@ HOME = {
         "p2b": "Y si un cliente te pide un justificante, lo tiene en unos toques, con tu logo.",
         "p2_alt": "Pantalla Informes, con el trimestre listo para enviar",
         "price_h": "2 semanas gratis.<br>Después, 9,99 € al&nbsp;mes.",
-        "price_a": "Un solo precio con todo dentro. Se renueva cada mes y lo cancelas cuando quieras desde tu iPhone. Es el precio de España: en otros países verás el tuyo en la app.",
+        "price_a": "Si prefieres pagar una vez al año, son 99,99 €. Los dos planes llevan todo dentro, se renuevan solos y se cancelan cuando quieras desde tu iPhone. Son los precios de España: en otros países verás los tuyos en la app.",
         "price_b": "<strong>Si lo dejas, no pierdes nada.</strong> Podrás ver y exportar todo lo que tengas. Lo único que se para es apuntar.",
         "yours": "Tus cuentas son solo tuyas",
         "yours_a": "Se guardan en tu iPhone y en tu iCloud. Nosotros no podemos verlas. No hay que crear una cuenta, no hay anuncios y nadie te sigue.",
@@ -143,7 +143,7 @@ HOME = {
     "en": {
         "h1": "Your day’s sales,<br>no fuss",
         "lead": "Tap a service every time you do it. Yornal adds it up and shows you how you’re doing.",
-        "trial": "2 weeks free. Then $11.99 a month.",
+        "trial": f"2 weeks free. Then {PRICE['en']}.",
         "pick": "What’s your business?",
         "pick_text": "Pick it and you start with its services and some starting prices. Change them to suit you.",
         "other_kind": "Yours isn’t there? Start from scratch and add whatever you like.",
@@ -156,7 +156,7 @@ HOME = {
         "p2b": "And if a customer asks for a receipt, it takes a few taps and has your logo on it.",
         "p2_alt": "The Reports screen, with the quarter ready to send",
         "price_h": "2 weeks free.<br>Then $11.99 a&nbsp;month.",
-        "price_a": "One price with everything included. It renews every month and you can cancel any time from your iPhone. That’s the US price: in other countries, you’ll see yours in the app.",
+        "price_a": "If you’d rather pay once a year, it’s $119.99. Both plans include everything, renew automatically, and you can cancel any time from your iPhone. Those are the US prices: in other countries, you’ll see yours in the app.",
         "price_b": "<strong>If you stop, you lose nothing.</strong> You can still view and export everything you have. The only thing that stops is logging.",
         "yours": "Your numbers are yours alone",
         "yours_a": "They’re saved on your iPhone and in your iCloud. We can’t see them. There’s no account to create, no ads and nobody tracking you.",
@@ -254,7 +254,7 @@ SUPPORT["es"] = f"""<article class="wrap doc">
 {faq("¿Qué pasa si cambio de iPhone?", "Entra con la misma cuenta de Apple e instala Yornal: tus datos llegan de iCloud. La primera vez puede tardar un poco, así que hazlo con conexión.")}
 {faq("¿Puedo guardar una copia aparte?", "Sí. En Ajustes, exporta una copia de seguridad: es un archivo con todo. Al importarla, sustituye lo que haya en la app.")}
 <h2>Suscripción</h2>
-{faq("¿Cuánto cuesta?", f"Las 2 primeras semanas son gratis. Después, {PRICE['es']} al mes en España. En otros países, el precio que veas en la app antes de suscribirte.")}
+{faq("¿Cuánto cuesta?", f"Las 2 primeras semanas son gratis. Después, {PRICE['es']} en España. En otros países, el precio que veas en la app antes de suscribirte.")}
 {faq("¿Cómo la cancelo?", "En el iPhone: Ajustes → tu nombre → Suscripciones → Yornal. Para que no se cobre el siguiente periodo, hazlo al menos 24 horas antes de que empiece. También vale para la prueba gratis.")}
 {faq("¿Pierdo mis datos si la cancelo?", "No. Podrás verlos y exportarlos cuando quieras. Solo deja de poderse apuntar.")}
 {faq("He cambiado de iPhone y me pide suscribirme", "Toca «Restaurar compra» en la pantalla de la suscripción, con la misma cuenta de Apple con la que pagaste.")}
@@ -277,7 +277,7 @@ SUPPORT["en"] = f"""<article class="wrap doc">
 {faq("What if I switch iPhones?", "Sign in with the same Apple Account and install Yornal: your data arrives from iCloud. The first time can take a little while, so do it with an internet connection.")}
 {faq("Can I keep a separate backup?", "Yes. In Settings, export a backup: it’s one file with everything. When you import it, it replaces whatever is in the app.")}
 <h2>Subscription</h2>
-{faq("How much does it cost?", f"The first 2 weeks are free. Then it’s {PRICE['en']} a month in the United States. In other countries, it’s the price you see in the app before you subscribe.")}
+{faq("How much does it cost?", f"The first 2 weeks are free. Then it’s {PRICE['en']} in the United States. In other countries, it’s the price you see in the app before you subscribe.")}
 {faq("How do I cancel?", "On your iPhone: Settings → your name → Subscriptions → Yornal. To avoid being charged for the next period, do it at least 24 hours before it starts. That goes for the free trial too.")}
 {faq("Do I lose my data if I cancel?", "No. You can view and export it whenever you like. You just can’t log anything new.")}
 {faq("I switched iPhones and it asks me to subscribe", "Tap “Restore purchase” on the subscription screen, using the same Apple Account you paid with.")}
@@ -341,13 +341,13 @@ PRIVACY["en"] = f"""<article class="wrap doc">
 </article>"""
 
 page("es", "home", "Yornal: tu negocio al día, sin líos",
-     f"Apunta con un toque lo que haces en tu negocio y mira cómo vas. Para peluquerías, estética, fisioterapia, clases, cafeterías y más. 2 semanas gratis; después, {PRICE['es']} al mes.",
+     f"Apunta con un toque lo que haces en tu negocio y mira cómo vas. Para peluquerías, estética, fisioterapia, clases, cafeterías y más. 2 semanas gratis; después, {PRICE['es']}.",
      home("es"), script=True)
 page("es", "privacy", "Política de privacidad · Yornal",
      "Yornal no recoge tus datos. Lo que apuntas se queda en tu iPhone y en tu propio iCloud.", PRIVACY["es"])
 page("es", "support", "Soporte · Yornal", "Ayuda de Yornal: apuntar, informes, tus datos y la suscripción.", SUPPORT["es"])
 page("en", "home", "Yornal: your day’s sales, no fuss",
-     f"Log what you do at your business with one tap and see how you’re doing. For barbers, salons, physios, tutors, coffee shops and more. 2 weeks free, then {PRICE['en']} a month.",
+     f"Log what you do at your business with one tap and see how you’re doing. For barbers, salons, physios, tutors, coffee shops and more. 2 weeks free, then {PRICE['en']}.",
      home("en"), script=True)
 page("en", "privacy", "Privacy policy · Yornal",
      "Yornal doesn’t collect your data. What you log stays on your iPhone and in your own iCloud.", PRIVACY["en"])
